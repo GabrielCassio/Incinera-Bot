@@ -1,37 +1,37 @@
-import js from "@eslint/js";
-import globals from "globals";
-import prettierConfig from "eslint-config-prettier";
-import tseslint from "typescript-eslint";
+import js from '@eslint/js';
+import globals from 'globals';
+import prettierConfig from 'eslint-config-prettier';
+import tseslint from 'typescript-eslint';
 
 export default [
-  js.configs.recommended,
-  ...tseslint.configs.recommended,
-  prettierConfig,
-  {
-    files: ["src/**/*.ts"],
-    languageOptions: {
-      globals: globals.node,
-      parserOptions: {
-        project: "tsconfig.json",
-      },
-    },
-    rules: {
-      "@typescript-eslint/no-floating-promises": [
-        "error",
-        {
-          ignoreIIFE: true,
-          ignoreVoid: true,
-        },
-      ],
-      "@typescript-eslint/no-inferrable-types": "off",
-      "@typescript-eslint/no-unused-vars": [
-        "error",
-        {
-          argsIgnorePattern: "_",
-          varsIgnorePattern: "_",
-        },
-      ],
-      'arrow-spacing': ['warn', { before: true, after: true }],
+	js.configs.recommended,
+	...tseslint.configs.recommended,
+	prettierConfig,
+	{
+		files: ['src/**/*.ts'],
+		languageOptions: {
+			globals: globals.node,
+			parserOptions: {
+				project: 'tsconfig.json',
+			},
+		},
+		rules: {
+			'@typescript-eslint/no-floating-promises': [
+				'error',
+				{
+					ignoreIIFE: true,
+					ignoreVoid: true,
+				},
+			],
+			'@typescript-eslint/no-inferrable-types': 'off',
+			'@typescript-eslint/no-unused-vars': [
+				'error',
+				{
+					argsIgnorePattern: '_',
+					varsIgnorePattern: '_',
+				},
+			],
+			'arrow-spacing': ['warn', { before: true, after: true }],
 			'brace-style': ['error', 'stroustrup', { allowSingleLine: true }],
 			'comma-dangle': ['error', 'always-multiline'],
 			'comma-spacing': 'error',
@@ -72,6 +72,6 @@ export default [
 			'space-unary-ops': 'error',
 			'spaced-comment': 'error',
 			yoda: 'error',
-    },
-  },
+		},
+	},
 ];

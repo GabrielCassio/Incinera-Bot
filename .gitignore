@@ -8,6 +8,7 @@ lerna-debug.log*
 
 # database
 *.sqlite
+*.sqlite.*.partial
 
 # package-json
 package-json.lock
